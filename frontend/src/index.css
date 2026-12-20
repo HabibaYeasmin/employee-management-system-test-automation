@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1e293b;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+input, button {
+  font-size: 16px;
+}
