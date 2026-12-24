@@ -1,4 +1,4 @@
-# Employee Management System — Full-Stack Development & Test Automation
+# Employee Management System - Full-Stack Development & Test Automation
 
 An end-to-end quality engineering portfolio project demonstrating full-stack application development, automated testing, API validation, database testing, and continuous integration.
 
